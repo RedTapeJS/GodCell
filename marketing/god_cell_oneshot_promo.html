@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOD CELL, The One-Shot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#0A0D18;
+  --void-lift:#131A2E;
+  --void-edge:#222C47;
+  --body-c:#E2A24B;
+  --mind-c:#9FE7F2;
+  --magic-c:#B79BE8;
+  --soul-c:#A7DB7C;
+  --fracture:#6F8FD8;
+  --parchment:#E3D7B8;
+  --rust:#8C4A32;
+  --ink:#241C14;
+  --text:#D6DCEC;
+  --text-dim:#8A94AE;
+  --display:"Fraunces",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --gut:clamp(20px,5vw,64px);
+  --measure:60ch;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--void);color:var(--text);font-family:var(--body);font-weight:300;
+  font-size:clamp(15px,1.05vw,17px);line-height:1.68;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1020px;margin:0 auto;padding:0 var(--gut)}
+.narrow{max-width:var(--measure)}
+
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;font-variation-settings:"SOFT" 20,"WONK" 1;margin:0;line-height:1.03;letter-spacing:-.015em}
+h1{font-size:clamp(2.9rem,8.4vw,5.8rem);line-height:1.02}
+h2{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.07}
+h3{font-size:clamp(1.35rem,2.2vw,1.75rem)}
+h4{font-size:1.12rem}
+p{margin:0 0 1.15em}
+strong{font-weight:600;color:#EEF2FA}
+a{color:var(--body-c);text-decoration:none;border-bottom:1px solid rgba(226,162,75,.35)}
+a:hover{border-bottom-color:var(--body-c)}
+.lede{font-family:var(--display);font-size:clamp(1.25rem,2.4vw,1.85rem);line-height:1.36;font-weight:300;color:#E7ECF7;letter-spacing:-.01em}
+.eyebrow{font-family:var(--mono);font-size:.7rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--text-dim);margin:0 0 1.6rem}
+.eyebrow .tick{color:var(--body-c)}
+.hang{font-family:var(--display);font-size:clamp(1.45rem,3vw,2.25rem);line-height:1.26;font-weight:300;letter-spacing:-.012em;color:#EDF1F9}
+.dim{color:var(--text-dim)}
+
+section{padding:clamp(72px,11vh,132px) 0;position:relative}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--void-edge) 12%,var(--void-edge) 88%,transparent);border:0;margin:0}
+
+/* HERO */
+.hero{min-height:94vh;display:flex;flex-direction:column;justify-content:center;padding:clamp(64px,11vh,120px) 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 70% at 46% 44%,rgba(226,162,75,.07),transparent 58%),
+             radial-gradient(90% 62% at 80% 42%,rgba(111,143,216,.10),transparent 60%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{margin:0 0 clamp(24px,4vh,42px)}
+.hero h1 .l2{display:block;color:var(--fracture)}
+.hero .lede{max-width:40ch}
+.topbar{position:absolute;top:0;left:0;right:0;padding:22px 0;z-index:2;
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--text-dim)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.topbar .tick{color:var(--body-c)}
+
+/* CTA */
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:clamp(30px,5vh,46px)}
+.btn{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:15px 26px;border-radius:2px;border:1px solid var(--void-edge);color:var(--text);
+  background:var(--void-lift);transition:border-color .25s,color .25s,background .25s}
+.btn:hover{border-color:var(--body-c);color:#EEF2FA}
+.btn.primary{background:var(--body-c);color:#1A130A;border-color:var(--body-c);font-weight:500}
+.btn.primary:hover{background:#EBB668}
+
+/* META STRIP */
+.meta{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dim);
+  display:flex;gap:clamp(18px,3vw,42px);flex-wrap:wrap;margin-top:clamp(34px,5vh,54px);
+  border-top:1px solid var(--void-edge);padding-top:1.4rem}
+.meta b{color:var(--body-c);font-weight:500}
+
+/* PREMISE BEATS */
+.stack{display:grid;gap:clamp(22px,3.5vh,38px);margin-top:clamp(30px,5vh,48px)}
+.beat{border-left:1px solid var(--void-edge);padding-left:clamp(18px,2.6vw,30px)}
+.beat.ember{border-left-color:rgba(226,162,75,.55)}
+.beat.frac{border-left-color:rgba(111,143,216,.5)}
+.beat p:last-child{margin-bottom:0}
+.beat .n{font-family:var(--mono);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-dim);display:block;margin-bottom:.5rem}
+
+/* SPLIT MOTIF */
+.split{margin:clamp(40px,7vh,72px) 0 0;max-width:740px}
+.split svg{width:100%;height:auto;display:block;overflow:visible}
+.split figcaption{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--text-dim);margin-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.split figcaption .a{color:var(--body-c)}
+.split figcaption .b{color:var(--fracture)}
+.grow{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s cubic-bezier(.33,.9,.4,1) forwards}
+.grow.d1{animation-delay:.35s}.grow.d2{animation-delay:.6s}.grow.d3{animation-delay:.85s}
+.grow.d4{animation-delay:1.05s}.grow.d5{animation-delay:1.25s}.grow.d6{animation-delay:1.45s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pulse{animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+
+/* MYTH (parchment) */
+.myth{background:var(--parchment);color:var(--ink);
+  background-image:radial-gradient(80% 55% at 22% 8%,rgba(140,74,50,.14),transparent 62%),
+                   radial-gradient(70% 50% at 88% 92%,rgba(36,28,20,.12),transparent 60%)}
+.myth h2,.myth .hang,.myth strong,.myth p{color:var(--ink)}
+.myth .eyebrow,.myth .eyebrow .tick{color:var(--rust)}
+.myth .dim{color:rgba(36,28,20,.6)}
+
+/* TWINS */
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,28px);margin-top:clamp(36px,6vh,58px)}
+.twin{background:var(--void-lift);border:1px solid var(--void-edge);border-radius:3px;
+  padding:clamp(22px,3vw,34px);position:relative;overflow:hidden}
+.twin::before{content:"";position:absolute;top:0;left:0;right:0;height:2px}
+.twin.ren::before{background:linear-gradient(90deg,var(--body-c),rgba(226,162,75,0))}
+.twin.kuro::before{background:linear-gradient(90deg,var(--fracture),rgba(111,143,216,0))}
+.twin h3{margin-bottom:.35rem}
+.twin .role{font-family:var(--mono);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.3rem}
+.twin.ren .role{color:var(--body-c)}
+.twin.kuro .role{color:var(--fracture)}
+.twin p:last-child{margin-bottom:0}
+.twin .kicker{font-family:var(--display);font-size:1.12rem;line-height:1.36;color:#EDF1F9;margin-top:1.2rem}
+
+/* PILLARS (follow) */
+.pills{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,1.6vw,18px);margin-top:clamp(36px,6vh,58px)}
+.pill{border:1px solid var(--void-edge);border-radius:3px;background:var(--void-lift);padding:clamp(16px,2vw,22px);position:relative;overflow:hidden}
+.pill::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--body-c)}
+.pill .k{font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dim);margin-bottom:.7rem}
+.pill .nm{font-family:var(--display);font-size:1.15rem;line-height:1.15;margin-bottom:.5rem;color:#EDF1F9}
+.pill p{font-size:.82em;margin:0;line-height:1.55;color:var(--text-dim)}
+
+/* LEDGER */
+.ledger{border:1px solid var(--void-edge);border-left:2px solid var(--body-c);border-radius:3px;
+  background:var(--void-lift);padding:clamp(24px,3vw,36px);margin-top:clamp(32px,5vh,50px);
+  font-family:var(--mono);font-size:.82rem;letter-spacing:.04em;line-height:2.1}
+.ledger .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--text-dim)}
+.ledger .row b{color:var(--body-c);font-weight:500}
+.ledger .row.hd{color:#EDF1F9;border-bottom:1px solid var(--void-edge);padding-bottom:.5rem;margin-bottom:.5rem}
+
+/* PLATFORMS */
+.plats{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(30px,5vh,46px)}
+.plat{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+  border:1px solid var(--void-edge);border-radius:2px;padding:12px 18px;color:var(--text-dim);background:var(--void-lift)}
+.plat b{color:var(--text);font-weight:500}
+
+/* HANDLE CALLOUT */
+.handle{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.8rem);color:var(--body-c);letter-spacing:-.01em}
+.handle .dimtag{color:var(--text-dim)}
+
+/* CLOSER */
+.closer{text-align:center;padding:clamp(100px,17vh,190px) 0}
+.closer .hang{max-width:26ch;margin:0 auto}
+.closer .hang .b{color:var(--body-c)}
+.closer .sig{font-family:var(--mono);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--text-dim);margin-top:2.2rem}
+.closer .cta-row{justify-content:center}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:820px){.pills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){
+  .twins{grid-template-columns:1fr}
+  .topbar{position:static;padding:18px 0 0}
+}
+@media print{
+  .rv{opacity:1;transform:none}
+  .grow{animation:none;stroke-dashoffset:0}
+  .pulse{animation:none;opacity:.8}
+  section{padding:34px 0;break-inside:avoid}
+  .hero{min-height:auto}
+  body{background:#fff;color:#111}
+  .btn,.cta-row{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="topbar"><div class="wrap">
+    <span><span class="tick">●</span> GOD CELL, Original Manga One-Shot</span>
+    <span>Free · MANGA Plus Creators</span>
+  </div></div>
+  <div class="wrap">
+    <p class="eyebrow rv"><span class="tick">✦</span> &nbsp;A 36-page black-and-white one-shot</p>
+    <h1 class="rv">One was born whole.<span class="l2">One was born locked.</span></h1>
+    <p class="lede rv">On an island where the strongest man alive can open any jar, a second-born twin who was meant to inherit nothing loses the one person who made him feel like something, and, chasing him, becomes something the island has no word for.</p>
+    <div class="cta-row rv">
+      <a class="btn primary" href="#read">Read it free →</a>
+      <a class="btn" href="#follow">Follow the build</a>
+    </div>
+    <div class="meta rv">
+      <span><b>36 pages</b> · B&amp;W</span>
+      <span><b>Action / shonen</b></span>
+      <span>Reads <b>left → right</b></span>
+      <span>A self-contained story</span>
+    </div>
+  </div>
+</header>
+
+<hr class="rule">
+
+<!-- WHAT IT IS -->
+<section>
+  <div class="wrap narrow">
+    <p class="eyebrow rv">01, What you're getting</p>
+    <h2 class="rv">A complete story in 36 pages. Not a teaser.</h2>
+    <div class="stack">
+      <div class="beat ember rv"><span class="n">The hook</span>
+        <p>A boy stops a truck the storm threw at an old woman and a child, with one hand. Nobody on the island has a word for what he just did. To explain it, he has to go back to when there were two of them.</p></div>
+      <div class="beat rv"><span class="n">The world, in one line</span>
+        <p>Only the <strong>firstborn</strong> of a family ever wakes a "cell", one power, if you're lucky. Second-borns get nothing. Ren was born second. He'd made his peace with that, because the person who beat him at everything was his twin.</p></div>
+      <div class="beat frac rv"><span class="n">The turn</span>
+        <p>His brother Kuro is carrying something that was never supposed to exist, and it's coming apart inside him. One ordinary evening it gets out. Then, at sixteen, Kuro is simply <strong>gone</strong>. No note. And Ren, powerless, second-born Ren, starts to change.</p></div>
+    </div>
+    <p class="hang rv" style="margin-top:clamp(40px,7vh,72px)">You don't need to know anything going in. It ends where it means to. If you want more after, there's a whole series behind it.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- THE MOTIF / TWO POWERS -->
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow rv">02, The signature image</p>
+      <h2 class="rv">Two brothers. Two kinds of light.</h2>
+      <p class="rv" style="margin-top:1.4rem;max-width:52ch">The whole book is drawn on one idea: the twins are <strong>identical</strong>, one face, and you tell them apart by <em>light</em>, never by features. Ren is drawn as a lit thing. Kuro as a shadowed one. Their powers are opposites of ink: Ren's <strong>grows</strong>, branching like roots; Kuro's <strong>cracks</strong>, a fracture running through glass.</p>
+    </div>
+    <figure class="split rv">
+      <svg viewBox="0 0 740 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two skulls: one with branching light that grows, one with fracturing light that breaks">
+        <!-- REN: branching growth -->
+        <g transform="translate(70,100)" fill="none" stroke="var(--body-c)" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="0" cy="0" r="1.5" class="pulse" fill="var(--body-c)" stroke="none"/>
+          <path class="grow d1" d="M0 0 L26 -14"/>
+          <path class="grow d2" d="M26 -14 L52 -26 M26 -14 L44 4"/>
+          <path class="grow d3" d="M0 0 L22 18"/>
+          <path class="grow d4" d="M22 18 L40 34 M22 18 L48 22"/>
+          <path class="grow d5" d="M0 0 L-24 -10 M-24 -10 L-46 -20 M-24 -10 L-40 8"/>
+          <path class="grow d6" d="M0 0 L-20 20 M-20 20 L-36 38"/>
+        </g>
+        <!-- KURO: fracture -->
+        <g transform="translate(560,100)" fill="none" stroke="var(--fracture)" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="0" cy="0" r="14" class="pulse" fill="var(--fracture)" opacity=".5" stroke="none"/>
+          <path class="grow d1" d="M-52 -30 L-14 -8 L20 -28"/>
+          <path class="grow d2" d="M20 -28 L56 -34"/>
+          <path class="grow d3" d="M-14 -8 L2 20 L-30 34"/>
+          <path class="grow d4" d="M2 20 L34 30 L58 18"/>
+          <path class="grow d5" d="M-14 -8 L-48 6"/>
+          <path class="grow d6" d="M-14 -8 L-6 -40"/>
+        </g>
+        <line x1="370" y1="34" x2="370" y2="166" stroke="var(--void-edge)" stroke-width="1"/>
+      </svg>
+      <figcaption>
+        <span class="a">REN, grows. earned, slowly.</span>
+        <span class="b">KURO, cracks. granted, breaking.</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- MYTH -->
+<section class="myth">
+  <div class="wrap narrow">
+    <p class="eyebrow rv">03, The thing underneath</p>
+    <h2 class="rv">The world remembers five gods and only four stories.</h2>
+    <p class="rv" style="margin-top:1.5rem"><strong>Five gods. Born whole, when the rest of us are born with the doors shut.</strong> Body. Mind. Magic. Soul. And a fifth, but no one remembers his story. Some say there never was one.</p>
+    <p class="hang rv" style="margin-top:1.7rem">What the fifth god carried didn't die. It got split in two, and handed, thousands of years later, to two boys born the same night on an island that isn't on most maps.</p>
+    <p class="dim rv" style="margin-top:1.4rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em">The one-shot never says this out loud. It's just there, in plain sight, for anyone reading twice.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- TWINS -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow rv">04, Who you're following</p>
+    <h2 class="rv narrow">The whole one is breaking. The locked one is waking.</h2>
+    <div class="twins">
+      <div class="twin ren rv">
+        <h3>Ren Itsuki</h3>
+        <p class="role">Born second · powerless · warm</p>
+        <p>Stubborn, kind, allergic to giving up. Raised by a quiet mother; came second at everything his whole childhood, by inches, every time, and never minded, because the person beating him was his brother.</p>
+        <p class="kicker">"My name is Ren Itsuki. I was born with nothing. I'm going to grow into something that can bring him home."</p>
+      </div>
+      <div class="twin kuro rv">
+        <h3>Kuro Itsuki</h3>
+        <p class="role">Born whole · taken · gone</p>
+        <p>The same face, drawn in shadow. Better than Ren at everything, and he never once kept score. He was carrying a power no one is meant to survive, and the day it surfaced, the thing he was most afraid of was hurting his brother.</p>
+        <p class="kicker">One evening it got out. At sixteen, they took him. Ren has been coming to find him ever since.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- READ -->
+<section id="read">
+  <div class="wrap narrow">
+    <p class="eyebrow rv">05, Where to read it</p>
+    <h2 class="rv">Free, on MANGA Plus Creators.</h2>
+    <p class="rv" style="margin-top:1.4rem;max-width:52ch">The one-shot goes up <strong>free</strong> on <strong>MANGA Plus Creators</strong>, Shueisha's own platform for original work. No sign-in wall, no paywall. When it's live, this is the first place it lands, followed by the mirror sites below.</p>
+    <div class="plats rv">
+      <span class="plat"><b>MANGA Plus Creators</b>, primary</span>
+      <span class="plat">GlobalComix</span>
+      <span class="plat">NamiComi</span>
+      <span class="plat">Pixiv</span>
+    </div>
+    <p class="rv" style="margin-top:clamp(28px,4vh,40px);font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;color:var(--text-dim)">
+      Drop date announced on the accounts below. Follow one and you won't miss it.
+    </p>
+    <div class="cta-row rv">
+      <a class="btn primary" href="#follow">Get the drop date →</a>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- FOLLOW / RUNWAY -->
+<section id="follow">
+  <div class="wrap">
+    <p class="eyebrow rv">06, Follow the build</p>
+    <h2 class="rv narrow">This is being made in the open.</h2>
+    <p class="rv narrow" style="margin-top:1.4rem">A first-time writer in Johannesburg and an artist in Cape Town, building a manga a page at a time. The account isn't a brand shouting announcements, it's the actual process, posted as it happens. Five things you'll see:</p>
+    <div class="pills">
+      <div class="pill rv"><div class="k">Pillar 01</div><div class="nm">The Twin&nbsp;Test</div><p>One twin, no caption. "Which one?" Answer tomorrow.</p></div>
+      <div class="pill rv"><div class="k">Pillar 02</div><div class="nm">The Cell</div><p>The branching light in the skull. Posted, never explained.</p></div>
+      <div class="pill rv"><div class="k">Pillar 03</div><div class="nm">The Ledger</div><p>What each page cost, in the open. Radical money transparency.</p></div>
+      <div class="pill rv"><div class="k">Pillar 04</div><div class="nm">Craft Notes</div><p>Why Kuro is drawn as the <em>absence</em> of ink. The twin problem.</p></div>
+      <div class="pill rv"><div class="k">Pillar 05</div><div class="nm">World Drip</div><p>The four cells, the rank ladder, the crest. One piece at a time.</p></div>
+    </div>
+
+    <div class="ledger rv" aria-label="Example of the Ledger posts">
+      <div class="row hd"><span>THE LEDGER, an example post</span><span>#GODCELL</span></div>
+      <div class="row"><span>Book length</span><b>36 pages</b></div>
+      <div class="row"><span>Team</span><b>1 writer · 1 artist</b></div>
+      <div class="row"><span>Budget</span><b>R1,200 / month</b></div>
+      <div class="row"><span>The deal</span><b>every page, in public</b></div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- HANDLE -->
+<section>
+  <div class="wrap narrow" style="text-align:center">
+    <p class="eyebrow rv" style="justify-content:center">07, One name, everywhere</p>
+    <p class="handle rv"><span class="dimtag">@</span>godcellmanga</p>
+    <p class="rv" style="margin-top:1.2rem;color:var(--text-dim);font-family:var(--mono);font-size:.72rem;letter-spacing:.1em">
+      X · INSTAGRAM · TIKTOK · BLUESKY · PIXIV · REDDIT
+    </p>
+    <p class="rv" style="margin-top:1.6rem;max-width:46ch;margin-left:auto;margin-right:auto">
+      Same handle on every platform. One hashtag from post one: <strong>#GODCELL</strong>. Follow wherever you already are, the drop date, the twin tests and the ledger all land there first.
+    </p>
+  </div>
+</section>
+
+<!-- CLOSER -->
+<section class="closer">
+  <div class="wrap">
+    <p class="hang rv">Four gods decided the answer to their brother was a sword.<br><span class="b">One boy is going to spend his whole life arguing they were wrong.</span></p>
+    <div class="cta-row rv">
+      <a class="btn primary" href="#read">Read the one-shot free</a>
+      <a class="btn" href="#follow">Follow @godcellmanga</a>
+    </div>
+    <p class="sig rv">GOD CELL · original manga · #GODCELL</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
