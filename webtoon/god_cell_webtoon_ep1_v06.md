@@ -1,11 +1,12 @@
 # GOD CELL, WEBTOON EPISODE 1
 
+> **VERSION 06 · 21 September 2026**, supersedes **v05. Delete v05.** Changed: one-shot page count 36 → 37 in the format warning. No content change.
 > **VERSION 05 · 31 July 2026**, supersedes **v04. Delete v04.** Changed: replaced em dashes with commas throughout (house style), no content change.
 > **VERSION 04 · 28 July 2026**, supersedes **v03. Delete v03.**
 > **Changed:** Soul cell colour gold → green (propagated). Still SECONDARY and still out of date on story, see the warning below.
 
 > ## ⚠️ SECONDARY, deferred format (flagged July 2026)
-> This is the **vertical-scroll full-colour webtoon** script. That format is **deferred**: the active production is the **36-page black-and-white page manga** one-shot (`god_cell_oneshot_script.md`, bible §9). Webtoon/Tapas come later.
+> This is the **vertical-scroll full-colour webtoon** script. That format is **deferred**: the active production is the **37-page black-and-white page manga** one-shot (`god_cell_oneshot_script.md`, bible §9). Webtoon/Tapas come later.
 >
 > Content here is broadly sound, but note:
 > - **"Ember"** is retired as the word for Ren's Cell, it is a **spark that branches**. (The *colour* ember-orange `#E2A24B` for the Body cell is still correct in the colour edition.)

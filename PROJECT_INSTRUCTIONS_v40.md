@@ -1,5 +1,6 @@
 # GOD CELL, PROJECT INSTRUCTIONS
 
+> **VERSION 40 · 09 December 2026**, supersedes v39, delete it. Changed: housekeeping on moving the project to a git repo. Two different files were both numbered v39 (01 Oct and 09 Nov); the 09 Nov one never picked up the 01 Oct changes, so this version records them: **`god_cell_oneshot_READING` v15** (synced to script v17, 37 pages) and **`GC_Storyboard_example` v02** (37-page skeleton). The newer versions of breakdown v02, panel guide v03, runway plan v07, COLOR v08 and webtoon ep1 v06 were rebuilt from the edits recorded in the 21 Sep chat and are now the live copies. The R1,200 row is gone from the one-shot promo. FLAGGED, still open: `god_cell_runway_plan` v07 has R1,200 in three places. No canon change.
 > **VERSION 39 · 09 November 2026**, supersedes v38, delete it. Changed: **`series_bible` v25 -> v26**, the fixed R1,200/month budget removed from §9 (spend varies month to month; R300/page and ~R11,100 total stay), and the production guardrail here reworded to match. FLAGGED: `god_cell_runway_plan` (3 R1,200 references) and `god_cell_oneshot_promo.html` (Ledger example row) carry the same figure; the promo is fixed, the runway plan needs the edit on its live version. Ledger updated. No canon change.
 > **VERSION 38 · 25 September 2026**, supersedes v37, delete it. Changed: **`series_bible` v24 -> v25**, pen name FINAL as **JJ Forge** (§9 CREATOR CREDIT), replacing JJ Onjiro; cover credit, artist item 4 and handle targets (`@jjforge` / `@jjforgemanga`, PENDING) updated; Onjiro logged as retired with the standing rule that the byline avoids another living culture's naming. FLAGGED: add the byline to the promo HTMLs and the cover credit line. Ledger updated. No canon change.
 > **VERSION 37 · 25 September 2026**, supersedes v36, delete it. Changed: **`series_bible` v23 -> v24**, recorded the one-shot cover as delivered and approved as-is (§9 THE COVER), cover-only liberties (Ren's long hair, Kuro's purple accents, Ren in shirt not jacket) logged as deliberate and not canon; artist item 2 narrowed to the cover's price. Ledger updated. No canon change.
@@ -61,14 +62,14 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `series_bible` | **v26** | 09 Nov 2026 |
 | `god_cell_oneshot_script` | **v17** | 21 Sep 2026 |
 | `god_cell_runway_plan` | **v07** | 21 Sep 2026 |
-| `PROJECT_INSTRUCTIONS` | **v39** | 09 Nov 2026 |
+| `PROJECT_INSTRUCTIONS` | **v40** | 09 Dec 2026 |
 | `season1_outline` | **v06** | 21 Sep 2026 |
 | `god_cell_character_design_MANGA` | **v06** | 31 Jul 2026 |
 | `god_cell_character_design_COLOR` | **v08** | 21 Sep 2026 |
 | `god_cell_character_template` | **v01** | 11 Aug 2026 · regenerated (was listed but missing from the folder) |
 | `god_cell_storyboard_breakdown` | **v02** | 21 Sep 2026 |
 | `god_cell_storyboard_panel_guide` | **v03** | 21 Sep 2026 |
-| `god_cell_oneshot_READING` | **v14** | trails script v17 (37 pages, new pp.18–19), needs resync |
+| `god_cell_oneshot_READING` | **v15** | 01 Oct 2026 · synced to script v17 (37 pages) |
 | `BRIEF_twins_MANGA` | **v04** | 11 Aug 2026 · B&W artist brief, regenerated from current canon (prior v03 was lost). The active-production twins brief |
 | `BRIEF_twins_MANHWA` | **v01** | 11 Aug 2026 · colour/webtoon twins brief (was unversioned) |
 | `BRIEF_crest_MANGA` | **v02** | 31 Jul 2026 |
@@ -77,7 +78,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `god_cell_oneshot_teaser.html` | live | 21 Sep 2026 · page count 37 |
 | `god_cell_oneshot_promo.html` | live | 31 Jul 2026 |
 | `god_cell_promo_audience.html` | live · brand v02 | 31 Jul 2026 |
-| `GC_Storyboard_example.pdf` | reference | 36-page skeleton, **needs a 37th page** (pp.18–19 split) |
+| `GC_Storyboard_example` (.pdf) | **v02** | 01 Oct 2026 · 37-page skeleton, new pp.18–19 |
 | all others | **v01** | unchanged |
 
 **FILENAME RULE REMINDER, this is where it went wrong once already.** `god_cell_oneshot_script.md` sat in the project with **no version number in the filename** while the ledger called it v04. Every live file must carry `_vNN` in the name. Unversioned files in the project are the failure mode this system exists to prevent.
@@ -87,10 +88,10 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 - `season1_outline.md`, 24-episode two-cour outline.
 - `god_cell_oneshot_script.md`, **the 37-page production script.** What is actually being drawn.
 - `god_cell_oneshot_45p_ARCHIVE.md`, the original 45-page draft. Reference only; do not work from it.
-- `god_cell_oneshot_READING.md`, a clean reader-facing cut of the one-shot. **Trails the production script (currently v14 vs script v16), resync before using.**
+- `god_cell_oneshot_READING.md`, a clean reader-facing cut of the one-shot. Synced to the production script as of the ledger; resync whenever the script bumps.
 - `god_cell_storyboard_breakdown.md`, **the page-by-page panel staging spec** for all 37 pages, built from the script. What each panel shows (shot, twin tone, one job, dialogue placement). A working tool, drawn from, not canon.
 - `god_cell_storyboard_panel_guide.md`, the how-to for filling panels by hand (fields per panel, page setup, twin-tone rule). Companion to the breakdown. A tool, not canon.
-- `GC_Storyboard_example.pdf`, the panel skeleton (page layouts, empty boxes) that the breakdown and guide fill in. Reference asset.
+- `GC_Storyboard_example_vNN.pdf`, the panel skeleton (37 pages) (page layouts, empty boxes) that the breakdown and guide fill in. Reference asset.
 - `god_cell_character_design_MANGA.md`, **B&W design bible. The active one.** Twin distinction built on tone value.
 - `god_cell_character_design_COLOR.md`, full-colour manhwa edition, for the later webtoon.
 - `god_cell_character_template.md`, **lean character interrogation form** (story-first, twin-aware, no trivia). A tool, not canon, use it to surface gaps, then record real decisions in the bible.

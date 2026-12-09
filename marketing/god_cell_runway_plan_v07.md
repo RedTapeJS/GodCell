@@ -1,8 +1,9 @@
 # GOD CELL, THE RUNWAY
 
+> **VERSION 07 · 21 September 2026**, supersedes **v06. Delete v06.** Changed: one-shot is now 37 pages; crest page reference now p.31; fixed a stale typhoon range in the teaser tactic (now pp.21–27, was pp.14–19); removed a pinned bible version from the header. The MPC scoring-window correction (first 7 days after posting, per the official Monthly Awards page) is **flagged, not yet applied.**
 > **VERSION 06 · 31 July 2026**, supersedes **v05. Delete v05.** Changed: replaced em dashes with commas throughout (house style), no content change.
 > **VERSION 05 · 28 July 2026**, supersedes **v04. Delete v04.** Changed: handle SECURED and locked to `godcellmanga` (X, Instagram, TikTok, Bluesky, Reddit all registered; Pixiv downgraded to optional nice-to-have); project email recorded; PENDING and OPEN handle lines retired.
-> **Aligned to:** series_bible v09, **the one-shot is 36 pages.**
+> **Aligned to:** series_bible (current), **the one-shot is 37 pages.**
 > **Contains:** THE ACCOUNTS · THE FIVE CONTENT PILLARS · MPC ranking mechanic (calendar month) · launch sequencing · MPC upload rules · #GODCELL tag.
 
 ### Building an audience before the one-shot exists
@@ -72,7 +73,7 @@ You have no pages yet, so you cannot sell pages. What you have is better suited 
 
 Holding the mirrors costs nothing, they have no time pressure, and it keeps the one scored window undivided.
 
-**NOT for the one-shot: Webtoon Canvas and Tapas.** Both are vertical-scroll-first. A 36-page left-to-right B&W book would have to be re-cut into scroll format, which is paid artist hours out of a R1,200/month budget, to reach readers who don't read page manga. Canvas and Tapas belong to the **colour webtoon edition**, later.
+**NOT for the one-shot: Webtoon Canvas and Tapas.** Both are vertical-scroll-first. A 37-page left-to-right B&W book would have to be re-cut into scroll format, which is paid artist hours out of a R1,200/month budget, to reach readers who don't read page manga. Canvas and Tapas belong to the **colour webtoon edition**, later.
 
 **Layer 3, owned.** The site and email list above. *(A free PDF lead-magnet was considered and rejected, it competes with the MPC page for the read.)*
 
@@ -80,7 +81,7 @@ Holding the mirrors costs nothing, they have no time pressure, and it keeps the 
 **MPC first. Every other contest after.** MPC's FAQ states that a work published commercially or **awarded in another manga contest may be excluded even if it reaches the Monthly Awards final selection**. Do not enter GOD CELL in anything carrying a prize until the MPC month has closed.
 
 Worth having on the calendar after that:
-- **Japan International MANGA Award** (Japan Ministry of Foreign Affairs), minimum 16 pages, **explicitly accepts already-published work**, and is **restricted to non-Japanese creators**. A published 36-page one-shot by a South African writer is exactly the profile. Best fit of anything found.
+- **Japan International MANGA Award** (Japan Ministry of Foreign Affairs), minimum 16 pages, **explicitly accepts already-published work**, and is **restricted to non-Japanese creators**. A published 37-page one-shot by a South African writer is exactly the profile. Best fit of anything found.
 - **Shueisha × Japan Expo joint contest**, original one-shot, 10–45 pages, English or French, open worldwide, judged by the MANGA Plus editor-in-chief and Shonen Jump+ editors. Runs annually around mid-year; an 11-month build lines up with the next window.
 - **Tezuka Award**, parked. Sources conflict on the page requirement (exactly 31 including cover vs. up to 55) and it has historically wanted unpublished work. Verify at source before ever committing; do not plan around it.
 
@@ -174,7 +175,7 @@ The binding constraint is **X: 15 characters max, letters/numbers/underscore onl
 
 - Move to a **dated** launch. Put it in every bio.
 - Post the **cover** as an event of its own.
-- Run the strongest sequence, the typhoon (pp.14–19), as a teaser. Two or three panels, no resolution.
+- Run the strongest sequence, the typhoon (pp.21–27), as a teaser. Two or three panels, no resolution.
 - **Reddit milestone post:** "I'm a first-time writer, my artist is in Cape Town, here's our manga, it drops on X." Honest, specific, no marketing voice.
 - Email list: a heads-up two weeks out and again three days out.
 - **Ask other creators directly.** Not a broadcast, individual messages to artists and comics accounts you've genuinely engaged with all year. This is why the eleven months mattered.
@@ -246,4 +247,4 @@ That alone, for eleven months, puts you ahead of nearly every first-time creator
 - ~~**Handle / account name**~~ **DONE (28 Jul 2026): `godcellmanga`, registered on X/Instagram/TikTok/Bluesky/Reddit; Pixiv optional. See THE ACCOUNTS.**
 - ~~Whether to post under your own name or a project name.~~ **DECIDED: project-named accounts, first-person voice.**
 - Cover design, not yet scripted or briefed.
-- **The crest**, needed for p.30, and it's a strong standalone social asset in its own right.
+- **The crest**, needed for p.31, and it's a strong standalone social asset in its own right.

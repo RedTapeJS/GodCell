@@ -1,5 +1,7 @@
 # GOD CELL, One-Shot
-Reading copy · from script v14 · 36 pages
+Reading copy · from script v17 · 37 pages
+
+> **VERSION 15 · 01 October 2026**, supersedes **v14. Delete v14.** Changed: resynced to `god_cell_oneshot_script` v17. The old page 18 (The Creep) is now two pages: p.18 THE CREEP (Ren, aiming at a doe and fawn, sees a wolf stalking the fawn, lowers the bow and runs) and p.19 THE CHASE (shoulder to shoulder with the wolf, clears a trunk, checks it off a low bank into the stream unhurt; first Cell motif and refrain caption). Every later page renumbered +1; the book is now 37 pages. All other pages checked line by line against the script: no other changes. Added this version block (v14 had none).
 
 ---
 
@@ -193,17 +195,31 @@ An old villager watches him carry two crates that should take two men. Frowns. S
 
 ## PAGE 18, THE CREEP
 
-Ren hunting in the woods with a bow. He draws, then pauses. Lowers it. Looks at his own hands, puzzled. He sets the bow down and runs at the deer instead, keeps pace with it, his own eyes going wide.
+The woods, a clearing by a stream. Ren, the bow drawn, an arrow on a doe and her fawn drinking at the water. Still. Patient. The hunter he was taught to be.
+
+His eye shifts, not his head. Low in the ferns across the clearing, a wolf, belly to the ground, stalking the fawn. Nobody points it out for him. He sees it himself.
+
+The wolf breaks cover. The doe and fawn bolt. Ren lowers the bow.
+
+He drops it in the grass and runs, the trees starting to smear. He is closing on the wolf, and his own eyes go wide at how fast.
 
 CAPTION: *Things started... happening.*
+
+## PAGE 19, THE CHASE
+
+Ren flat out, shoulder to shoulder with the wolf, both at full stride through the trees. The wolf's eye rolls toward him.
+
+A fallen trunk across the path. Ren clears it without breaking stride, his body deciding before he does.
+
+The shoulder check. The wolf goes tumbling off a low bank into the stream below. SFX: THUD
 
 Cut inside Ren's skull: a tiny faint spark at the back of the brain, and as he runs, a single thread of white light sparks off it and branches, growing. Healthy. Alive.
 
 CAPTION: *I didn't have a word for it. Nobody on that island did.*
 
-Ren stopped in the trees, breathing hard, deer gone, staring at his own open hands.
+Ren stopped at the edge of the bank, breathing hard, staring at his own open hands. Below, small, the wolf scrambles out of the water unhurt, looks back at him once, and slinks off. The doe and fawn are long gone.
 
-## PAGE 19, FEATS, AND THE TOWN NOTICES
+## PAGE 20, FEATS, AND THE TOWN NOTICES
 
 Ren catching a falling crate that would have crushed his foot, one-handed, without looking. Climbing a sheer cliff face he used to need rope for, fast, easy. Catching a fish with his hand out of the river. Each time, the spark's web spreads a little more.
 
@@ -215,25 +231,25 @@ CAPTION: *I wasn't hiding it. I didn't know there was anything to hide.*
 
 Sayuri watching him from a window, and for the first time, real fear in her. Not for what the island thinks. For something older. Her eyes flick up to the latched box on top of the cupboard. She doesn't touch it.
 
-## PAGE 20
+## PAGE 21
 
 Black clouds swallow the island. Wind bends the palms flat. Rain like nails.
 
 CAPTION: *And then the storm came.*
 
-## PAGE 21
+## PAGE 22
 
 Ren in his element, running door to door, boarding windows, herding neighbours toward the town hall shelter, carrying an old man on his back through the flood. He's not showing off. He's just the guy who helps.
 
-## PAGE 22
+## PAGE 23
 
 Inside the chaos, he spots the same grandmother and little girl still out in the open, far from the hall, struggling against the wind. The wind takes a truck, it lifts off its wheels, tumbles, hurtles toward them. The grandmother turns, sees it, can't move, shields the child.
 
-## PAGE 23
+## PAGE 24
 
 Ren's face. The calculation that isn't calculation, pure instinct. He moves. Then the crossing: he covers the impossible distance in a blur, the world stretching around him, speed lines tearing the panel apart.
 
-## PAGE 24, THE HOLD
+## PAGE 25, THE HOLD
 
 Impact. His palm meets the underside of the truck. His feet plough backward through the mud, two furrows. It doesn't stop. His arm, elbow going the wrong way, tendons standing off the forearm.
 
@@ -245,11 +261,11 @@ CAPTION: *I decided not to care.*
 
 Inside his skull the spark flares wider than it has ever been, the web throwing out new branches in real time.
 
-## PAGE 25
+## PAGE 26
 
 The same moment as page 2, now in full context. Between them. Hand up. The truck crushing to a dead stop against his palm, debris exploding outward. SFX: KRSH-SHHH
 
-## PAGE 26, AFTERMATH
+## PAGE 27, AFTERMATH
 
 The truck settles. Ren lowers his hand, breathing hard, rain running off him. The shard is already there in his shoulder, jacket torn, a dark wet line, but he hasn't so much as glanced at it. He's already turning away from the wreck, crouching to the little girl's height, one hand out low and open. Gentle. The wound is right there on his shoulder, ignored. He goes to her first.
 
@@ -262,7 +278,7 @@ The town hall doorway, full of faces. They are not looking at the truck. They ar
 CAPTION: *That's when I understood. I wasn't one of them anymore.*
 CAPTION: *Second-borns don't do this.*
 
-## PAGE 27, THE ISLAND FLINCHES
+## PAGE 28, THE ISLAND FLINCHES
 
 Days later. Clear sky, wreckage being cleared. Ren carries a beam past a work crew, in a plain vest now, no jacket, the bandage across his shoulder in full view. The work stops as he passes. Starts again behind him. A small boy who used to trail after Ren, half behind his mother's leg now, her hand flat on his chest. Not fast. Just there. A fisherman Ren pulled out of the flood reaches for the net; the man takes it himself.
 
@@ -277,7 +293,7 @@ Ren has no answer.
 CAPTION: *Nobody was angry. That would have been easier.*
 CAPTION: *They just didn't have a word for me. And neither did I.*
 
-## PAGE 28, THE QUESTION
+## PAGE 29, THE QUESTION
 
 Later. Ren alone, looking at his own hands in the wreckage-strewn dawn. The spark and its grown web, quiet now, holding steady. Ren's face, resolved, something clicking into place.
 
@@ -288,7 +304,7 @@ CAPTION: *There was only one place with answers. And only one person I wanted to
 
 # ACT THREE, THE LEAVING
 
-## PAGE 29, TELLING HER
+## PAGE 30, TELLING HER
 
 Night. Kitchen. Ren, packed bag at his feet, faces Sayuri.
 
@@ -298,7 +314,7 @@ Sayuri's face, a whole silent war. She opens her mouth. The box is visible behin
 
 SAYURI: "...I know."
 
-## PAGE 30, THE GIFT, THE CREST
+## PAGE 31, THE GIFT, THE CREST
 
 Sayuri reaches up and takes the old latched box down from the cupboard. Wipes the dust off the lid with her thumb. Holds it a long moment. She unlatches it, we see her face, not the contents, closes it again, and puts the whole box in Ren's pack herself.
 
@@ -309,7 +325,7 @@ Close on the crest on the lid as she closes the pack, the audience sees it clear
 SAYURI: "...If you find Kuro. Bring him home."
 REN: "I will. I promise."
 
-## PAGE 31, THE ROOM
+## PAGE 32, THE ROOM
 
 Ren stops at the twins' old room. Kuro's bed, still made, still empty. He sits on it a moment. The window, still open, the curtain still breathing in the sea wind, exactly as it was the morning he left. Nobody ever closed it.
 
@@ -319,7 +335,7 @@ Ren stands, shoulders the pack, doesn't look back.
 
 CAPTION: *This time I'm catching up.*
 
-## PAGE 32, THE ISLAND SEES HIM OFF
+## PAGE 33, THE ISLAND SEES HIM OFF
 
 The grandmother and the little girl from the typhoon press something small into his hands, a charm, food for the trip. A neighbour nods at him. Another doesn't. Both are true. Old Mr. Tomari grips his shoulder, the shoulder of the jacket he gave him, which fits Ren properly now. Neither of them mentions it. Wider: a modest knot of people at the harbour. Not the whole town. Enough.
 
@@ -327,7 +343,7 @@ CAPTION: *They didn't understand what I was. Neither did I. But they packed me l
 
 Sayuri, apart from the others, arms folded, watching him go.
 
-## PAGE 33, THE BOAT
+## PAGE 34, THE BOAT
 
 Ren on the deck of a small ferry pulling away from Tomoshima. Sayuri on the dock, growing smaller. He looks back at the island, the only world he has known. Then forward, the open sea, and far ahead, faint on the horizon, the towers of the mainland. A whole world. Somewhere in it, Kuro.
 
@@ -338,11 +354,11 @@ Ren at the rail, wind in his face. For the first time since the empty bed, a rea
 CAPTION: *I didn't know what I'd become. I didn't know what he'd become.*
 CAPTION: *I only knew I'd find him. However long it took. However far I had to grow.*
 
-## PAGE 34, THE FAINTEST SHADOW
+## PAGE 35, THE FAINTEST SHADOW
 
 Hard cut, elsewhere, somewhere far, cold and immaculately clean. A gloved hand. A window. City lights. The same tremor of cracked-glass light we saw on the island, pure white knocked out of black, racing across a wrist, before a second gloved hand steadies it, almost gently. A figure seen only from behind at a great window, shoulders that echo Ren's. He wears a long ceremonial robe over plain dark clothing, solid black, and completely unmarked. No crest, no emblem, no insignia anywhere on him. Not named. Not explained. Just: he's out there, and something is wrong.
 
-## PAGE 35, THE PROMISE
+## PAGE 36, THE PROMISE
 
 The ferry small against the vast approaching city, impossibly big, full of danger and answers. Ren a tiny determined figure at its prow, sun breaking through, mainland close. Faintly in the sky above, the spark-and-web, as if the whole world is one waking mind. His face. He cracks a grin, the first real one in a long time.
 
@@ -351,7 +367,7 @@ REN (to himself): "Ready or not, brother."
 CAPTION: *My name is Ren Itsuki. I was born with nothing.*
 CAPTION: *I'm going to grow into something that can bring him home.*
 
-## PAGE 36
+## PAGE 37
 
 A single small mark at the centre of a mostly black page: the crest from the box lid, alone. White on black. No words.
 

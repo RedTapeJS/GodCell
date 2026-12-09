@@ -2,7 +2,7 @@
 
 This repo is the working home of **GOD CELL**, an original action/shonen manga series by JJ Forge. It holds the canon, the 37-page one-shot in production, design briefs, and marketing material. It is a writing project, not software: the deliverables are Markdown docs, HTML promo pages and image assets.
 
-**The full operating manual is `PROJECT_INSTRUCTIONS_v39.md` (repo root). Read it before doing anything.** This file is the short version plus repo-specific rules.
+**The full operating manual is `PROJECT_INSTRUCTIONS_v40.md` (repo root). Read it before doing anything.** This file is the short version plus repo-specific rules.
 
 ## Start of every session
 1. Read `canon/series_bible_v26.md` first. It is the single source of truth for all canon.
@@ -39,11 +39,8 @@ Creative partner and story editor, not an order-taker. Push back plainly when an
 | `assets/` | misc reference material (cover credit text) |
 | `archive/` | superseded drafts kept for reference only. Do not work from them. |
 
-## Known drift (as of the import, 09 Dec 2026)
-The ledger in `PROJECT_INSTRUCTIONS_v39.md` lists some files at newer versions than the copies that were in the claude.ai project. The repo holds what was actually there:
-- `god_cell_storyboard_breakdown` is v01 here (ledger says v02, 37 pages); `god_cell_storyboard_panel_guide` is v02 (ledger v03).
-- `god_cell_runway_plan` is v06 (ledger v07); `god_cell_character_design_COLOR` is v07 (ledger v08); `god_cell_webtoon_ep1` is v05 (ledger v06).
-- `god_cell_oneshot_READING` v14 trails the v17 script (still 36 pages).
-- `GC_Storyboard_example.pdf` is a 36-page skeleton; needs a 37th page.
-- Runway plan and the one-shot promo still carry the retired R1,200/month figure.
-If the newer versions exist somewhere (downloads folder), add them here and delete the older ones.
+## Open items (as of 09 Dec 2026)
+- `marketing/god_cell_runway_plan_v07.md` still has the retired R1,200/month figure in three places (Webtoon/Tapas note, personal-account rule, Pillar 3 example).
+- Script p.10 typo: `", Ha! Got you!"` should read `"Ha! Got you!"`.
+- `GC_Storyboard_example_v02.pdf` pages 18–19 headers use a stand-in mono font (cosmetic).
+- `assets/DOC042_cover_credit.md` is the text only; the original cover-credit PDF scan was not copied.

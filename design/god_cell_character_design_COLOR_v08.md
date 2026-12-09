@@ -1,6 +1,7 @@
 # GOD CELL, CHARACTER DESIGN · COLOUR EDITION
 ### For the manhwa / vertical-scroll webtoon (Webtoon Canvas, Tapas)
 
+> **VERSION 08 · 21 September 2026**, supersedes **v07. Delete v07.** Changed: one-shot page count 36 → 37 in the edition note. No design change.
 > **VERSION 07 · 31 July 2026**, supersedes **v06. Delete v06.** Changed: replaced em dashes with commas throughout (house style), no content change.
 > **VERSION 06 · 31 July 2026**, supersedes **v05. Delete v05.**
 > **Changed (v06):** Enforcer **MASK functional brief** added, lower-face respirator housing self-dosed gas canisters (the chemical leash, bible §5 v12); upper face bare; a dose settles his fracture-light. Mask *visual* design still Gabi's; Season-2 non-recognition mechanism parked (bible §2b Q4).
@@ -11,7 +12,7 @@
 
 > **TWO EDITIONS EXIST, USE THE RIGHT ONE.**
 > - **THIS FILE, Colour edition.** Full-colour manhwa, vertical scroll. Colour carries the cell-coding and the twin distinction. For Webtoon/Tapas.
-> - **`god_cell_character_design_MANGA.md`, Black-and-white edition.** Page-format manga with screentone, JJK × Black Clover direction. Colour is unavailable, so the twin distinction is rebuilt on tone value. **For MANGA Plus Creators and the 36-page one-shot, currently the active production.**
+> - **`god_cell_character_design_MANGA.md`, Black-and-white edition.** Page-format manga with screentone, JJK × Black Clover direction. Colour is unavailable, so the twin distinction is rebuilt on tone value. **For MANGA Plus Creators and the 37-page one-shot, currently the active production.**
 >
 > The *characters* are identical across both. Only the rendering language differs. Any change to who someone IS must be made in both files.
 

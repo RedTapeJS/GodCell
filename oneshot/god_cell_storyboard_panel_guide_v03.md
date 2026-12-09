@@ -1,9 +1,10 @@
 # GOD CELL, Storyboard Panel Guide
 
-**Version:** v02
-**Date:** 11 Aug 2026
-**Supersedes:** v01 (delete v01)
-**What changed:** Made paper-native. Removed the two software-specific lines (this is drawn by hand, matching Gabi's own workflow). Added §0.5, Working on paper: page setup (B5/A4 spec, resolution, the three page zones, the safe-frame rule). Everything else unchanged.
+**Version:** v03
+**Date:** 21 Sep 2026
+**Supersedes:** v02 (delete v02)
+**What changed:** Book is now 37 pages (the creep split into pp.18–19); page references from the old p19 onward moved +1 (crest page now p31). Nothing else changed.
+**What changed (v02):** Made paper-native. Removed the two software-specific lines (this is drawn by hand, matching Gabi's own workflow). Added §0.5, Working on paper: page setup (B5/A4 spec, resolution, the three page zones, the safe-frame rule). Everything else unchanged.
 **What changed (v01):** First version. A working tool, not canon. Companion to the panel skeleton (`GC_Storyboard_example`). The skeleton gives you each page's beat, panel count, composition and mood. This guide covers what goes INSIDE each box and what you annotate so Gabi can draw from it.
 
 ---
@@ -63,7 +64,7 @@ Not every panel needs all nine written out. But run through them mentally for ea
 
 Rough. Stick figures, boxes for heads, arrows for eyelines and camera movement, a scribble for the key pose. That is the professional "name" stage and it is deliberately loose.
 
-Two reasons to stay rough. First, it saves your time, you have 36 pages to block out. Second, and this matters more, an over-rendered thumbnail boxes Gabi in. She is the artist. Give her clear staging and let her draw it. Nail the things that are decisions (who is where, what the shot is, which twin is lit), leave the things that are craft (line, texture, final anatomy) to her.
+Two reasons to stay rough. First, it saves your time, you have 37 pages to block out. Second, and this matters more, an over-rendered thumbnail boxes Gabi in. She is the artist. Give her clear staging and let her draw it. Nail the things that are decisions (who is where, what the shot is, which twin is lit), leave the things that are craft (line, texture, final anatomy) to her.
 
 The line to hold: specify intent, not execution.
 
@@ -143,7 +144,7 @@ Caption: "nobody had a word for what I did that day."
 Caption: "Nobody taught us. We just knew how." (the tell)
 - Seven small panels equals a sprint. One clean idea each: a step, a guard, a feint, a counter. Keep both fighters on consistent sides (180 rule). Mark every panel R or K and hold the lit/shadowed contrast even mid-motion. The line "we just knew how" is the tell, so stage a beat of uncanny synchronisation between the twins, a mirrored movement, and note it for Gabi as the panel that carries the subtext. Fast read means minimal balloons, let the bodies talk.
 
-**p30, THE GIFT / CREST, 4 panels, CLOSE, → , solemn**
+**p31, THE GIFT / CREST, 4 panels, CLOSE, → , solemn**
 Dialogue: Sayuri, "Your father left this. For both of you." / "If you find Kuro. Bring him home." Crest seen once.
 - Four close panels, solemn: this is a slow, heavy page after the action. Live in faces and hands. The crest is "seen once," so give it exactly one clean panel, framed with weight, and do not repeat it, the single appearance is the point. Stage the two lines across separate panels so each lands. Heavy stillness, space around the figures, quiet blacks. Note to Gabi: the crest is the locked spec, render to brief, and "bring him home" is the emotional seed of the final line, so hold on the reaction after it.
 
@@ -176,5 +177,5 @@ Most panels only need three or four lines filled. The template is there so you n
 - Do not stage a face where the balloon has to go.
 - Do not let the reader's eye snag against the left-to-right flow without a reason.
 - Do not draw a twin without deciding lit or shadowed.
-- Do not repeat a "seen once" image (the crest on p30).
+- Do not repeat a "seen once" image (the crest on p31).
 - Do not annotate execution ("use a 3px G-pen line"), annotate intent ("clean sharp linework, cold"). Line is Gabi's.
