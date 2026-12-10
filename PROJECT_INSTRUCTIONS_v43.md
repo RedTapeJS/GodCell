@@ -1,5 +1,6 @@
 # GOD CELL, PROJECT INSTRUCTIONS
 
+> **VERSION 43 · 10 December 2026**, supersedes v42, delete it. Changed: ADDED **`BRIEF_saki` v01** (`design/`, .html + .pdf), the artist-facing Saki Hodaka character bio for Gabi, sourced from the bible §2b and the B&W design bible. Includes a reference look chosen by the creator (the white-tabard, dark-armour outfit; hair long but normally tied up in a neat bun, the creator's call) plus a second reference for the spear, recorded as inspiration only, NOT locked: it is not yet in either design edition. Carries editorial suggestions (keep the spear, lighter armour, modern House battle dress, collar kept below the mouth so she never rhymes with the Enforcer's respirator, no glowing eyes); her age is shown as open. Ledger and file list updated. No canon change.
 > **VERSION 42 · 10 December 2026**, supersedes v41, delete it. Changed: ADDED **`BRIEF_genzo` v01** (`design/`, .html + .pdf), the artist-facing Genzo Iwato character bio for Gabi, sourced from the bible §2b, the Season 1 outline and the B&W design bible. Includes a reference look chosen by the creator, recorded there as inspiration only, NOT locked: it is not yet in either design edition, and his age is shown as 40s to 50s, open. Ledger and file list updated. No canon change.
 > **VERSION 41 · 10 December 2026**, supersedes v40, delete it. Changed: **`god_cell_runway_plan` v07 -> v08**, the retired R1,200/month figure removed in all three places (Pillar 3 example rebuilt on real numbers). **`god_cell_oneshot_script` v17 -> v18**, p.10 typo fixed. Clears the v40 flag. Ledger updated. No canon change.
 > **VERSION 40 · 09 December 2026**, supersedes v39, delete it. Changed: housekeeping on moving the project to a git repo. Two different files were both numbered v39 (01 Oct and 09 Nov); the 09 Nov one never picked up the 01 Oct changes, so this version records them: **`god_cell_oneshot_READING` v15** (synced to script v17, 37 pages) and **`GC_Storyboard_example` v02** (37-page skeleton). The newer versions of breakdown v02, panel guide v03, runway plan v07, COLOR v08 and webtoon ep1 v06 were rebuilt from the edits recorded in the 21 Sep chat and are now the live copies. The R1,200 row is gone from the one-shot promo. FLAGGED, still open: `god_cell_runway_plan` v07 has R1,200 in three places. No canon change.
@@ -64,7 +65,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `series_bible` | **v26** | 09 Nov 2026 |
 | `god_cell_oneshot_script` | **v18** | 10 Dec 2026 |
 | `god_cell_runway_plan` | **v08** | 10 Dec 2026 |
-| `PROJECT_INSTRUCTIONS` | **v42** | 10 Dec 2026 |
+| `PROJECT_INSTRUCTIONS` | **v43** | 10 Dec 2026 |
 | `season1_outline` | **v06** | 21 Sep 2026 |
 | `god_cell_character_design_MANGA` | **v06** | 31 Jul 2026 |
 | `god_cell_character_design_COLOR` | **v08** | 21 Sep 2026 |
@@ -76,6 +77,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `BRIEF_twins_MANHWA` | **v01** | 11 Aug 2026 · colour/webtoon twins brief (was unversioned) |
 | `BRIEF_crest_MANGA` | **v02** | 31 Jul 2026 |
 | `BRIEF_genzo` (.html + .pdf) | **v01** | 10 Dec 2026 · Genzo Iwato bio for the artist; reference look not locked |
+| `BRIEF_saki` (.html + .pdf) | **v01** | 10 Dec 2026 · Saki Hodaka bio for the artist; reference look not locked |
 | `god_cell_brand` | **v05** | 06 Aug 2026 |
 | `god_cell_webtoon_ep1` | **v06** | 21 Sep 2026 |
 | `god_cell_oneshot_teaser.html` | live | 21 Sep 2026 · page count 37 |
@@ -101,6 +103,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 - `BRIEF_twins_MANGA.md`, **the B&W artist-facing twins brief** (v04). Lean extract for the format in active production, what you hand Gabi. The design bible stays canon; this is the sendable summary.
 - `BRIEF_twins_MANHWA.md`, the colour/webtoon twins design brief (v01), for the later vertical-scroll track.
 - `BRIEF_genzo.html` / `.pdf`, **the artist-facing Genzo Iwato bio** (role, personality, power, B&W tells, Season 1 beats, key lines, open design items, reference look). The PDF is the WhatsApp-friendly copy. The bible and design bible stay canon; this is the sendable summary.
+- `BRIEF_saki.html` / `.pdf`, **the artist-facing Saki Hodaka bio** (role, personality, power, reference look and what to change, B&W notes, her first note with Ren, open design items). The PDF is the WhatsApp-friendly copy. The bible and design bible stay canon; this is the sendable summary.
 - `god_cell_runway_plan.md`, the pre-launch audience plan. Accounts, five content pillars, launch sequencing.
 - `god_cell_brand.md`, **locked visual identity** for all promo/marketing. Hard black/white split, cell-blue accent (#7ED9FC), grotesque wordmark, #GODCELL pill. Governs avatars, banners, social cards and the promo docs (which still need restyling to it).
 - `god_cell_promo_audience.html`, the **series pitch** promo (sells the whole world/story). Prints to PDF.
