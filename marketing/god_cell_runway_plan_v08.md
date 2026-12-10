@@ -1,5 +1,6 @@
 # GOD CELL, THE RUNWAY
 
+> **VERSION 08 · 10 December 2026**, supersedes **v07. Delete v07.** Changed: removed the retired R1,200/month figure (bible §9: no fixed monthly budget). Webtoon/Tapas note and the personal-account rule now say the budget varies; the Pillar 3 Ledger example is rebuilt on real numbers (R300/page, 11 pages done = R3,300 of ~R11,100, R7,800 to go) and no longer implies a fixed monthly spend. No other change.
 > **VERSION 07 · 21 September 2026**, supersedes **v06. Delete v06.** Changed: one-shot is now 37 pages; crest page reference now p.31; fixed a stale typhoon range in the teaser tactic (now pp.21–27, was pp.14–19); removed a pinned bible version from the header. The MPC scoring-window correction (first 7 days after posting, per the official Monthly Awards page) is **flagged, not yet applied.**
 > **VERSION 06 · 31 July 2026**, supersedes **v05. Delete v05.** Changed: replaced em dashes with commas throughout (house style), no content change.
 > **VERSION 05 · 28 July 2026**, supersedes **v04. Delete v04.** Changed: handle SECURED and locked to `godcellmanga` (X, Instagram, TikTok, Bluesky, Reddit all registered; Pixiv downgraded to optional nice-to-have); project email recorded; PENDING and OPEN handle lines retired.
@@ -73,7 +74,7 @@ You have no pages yet, so you cannot sell pages. What you have is better suited 
 
 Holding the mirrors costs nothing, they have no time pressure, and it keeps the one scored window undivided.
 
-**NOT for the one-shot: Webtoon Canvas and Tapas.** Both are vertical-scroll-first. A 37-page left-to-right B&W book would have to be re-cut into scroll format, which is paid artist hours out of a R1,200/month budget, to reach readers who don't read page manga. Canvas and Tapas belong to the **colour webtoon edition**, later.
+**NOT for the one-shot: Webtoon Canvas and Tapas.** Both are vertical-scroll-first. A 37-page left-to-right B&W book would have to be re-cut into scroll format, which is paid artist hours out of a tight, variable budget, to reach readers who don't read page manga. Canvas and Tapas belong to the **colour webtoon edition**, later.
 
 **Layer 3, owned.** The site and email list above. *(A free PDF lead-magnet was considered and rejected, it competes with the MPC page for the read.)*
 
@@ -96,7 +97,7 @@ Worth having on the calendar after that:
 
 **But the voice is first person.** *"I paid for page eleven this month"*, never *"GOD CELL is excited to announce."* Brand voice on an account with forty followers is the fastest way to look fake. **The handle is the project; the narrator is you.**
 
-**Do NOT run a personal account in parallel.** One person, R1,200/month, eleven months. Two account sets is how this dies in month four.
+**Do NOT run a personal account in parallel.** One person, a budget that changes month to month, eleven months. Two account sets is how this dies in month four.
 
 ### Handle spec
 The binding constraint is **X: 15 characters max, letters/numbers/underscore only** (no periods, no hyphens). Instagram allows 30, TikTok 24, but one string everywhere is worth more than a shorter one on some platforms. **Avoid underscores** even though they are legal: they disappear in underlined links and get mistyped.
@@ -121,7 +122,7 @@ The binding constraint is **X: 15 characters max, letters/numbers/underscore onl
 
 **2 · THE CELL**, the branching light in the skull. Post it, never explain it. The mystery is the engagement.
 
-**3 · THE LEDGER**, *"Month 4. Page 11 is done. R1,200 out this month, R6,300 to go."* Radical cost transparency. Indie audiences reward it heavily, it needs zero new art, and it fills the weeks when nothing has been delivered. It is also the honest version of the story you already have: a South African writer and a Cape Town artist building a manga on R1,200 a month.
+**3 · THE LEDGER**, *"Month 4. Page 11 is done. R900 out this month, three pages. R7,800 to go."* Radical cost transparency. Indie audiences reward it heavily, it needs zero new art, and it fills the weeks when nothing has been delivered. It is also the honest version of the story you already have: a South African writer and a Cape Town artist building a manga page by page, paid for as each month allows.
 
 **4 · CRAFT NOTES**, why Kuro is drawn as the *absence* of ink. The B&W twin problem. Screentone tests. Rejected passes vs. finals. **This is what makes other artists follow you, and artists are the accounts that boost you.** Highest-leverage pillar for reach.
 

@@ -1,6 +1,7 @@
 # GOD CELL, One-Shot
 ### Manga Script · **37 pages** · Origin Story
 
+> **VERSION 18 · 10 December 2026**, supersedes **v17. Delete v17.** Changed: fixed a leftover from the em dash cleanup in Ren's p.10 line (`", Ha! Got you!"` now reads `"Ha! Got you!"`). No story or page-count change (37).
 > **VERSION 17 · 21 September 2026**, supersedes **v16. Delete v16.** Changed: **page 18 (The Creep) rebuilt and split into two pages, pp.18–19; book is now 37 pages.** Ren, aiming at a doe and fawn, catches a wolf stalking the fawn from the corner of his eye, lowers the bow, runs the wolf down shoulder to shoulder, clears a fallen trunk, and checks it off a low bank into a stream (unhurt); first Cell motif moves to p.19 P4 with the refrain caption. Shows the composite cell as speed, agility and strength together; protection-not-the-kill rhymes with the typhoon. **Every page from the old 19 onward renumbered +1** (typhoon now pp.21–27, Act Two pp.17–29, Act Three pp.30–37, button p.37, crest reveal p.31); all internal references updated. Acts ≈16 / 13 / 8.
 > **VERSION 16 · 02 August 2026**, supersedes **v15. Delete v15.** Changed: fixed one more stale page reference, the page-36 button now cites the crest from the box lid at **p.30** (was p.26), matching the box-staging note (p.19/29/30/36) and the page-30 reveal. No story or page-count change (36).
 > **VERSION 15 · 02 August 2026**, supersedes **v14. Delete v14.** Changed: corrected a stale page reference in the format notes, the rendering-drift now reads pages **14–15** (was 10–11), matching the page-15 artist note and the actual page content. The 10–11 number predated the sparring insertion (pages 9–12), which shifted the drift down four pages. No story or page-count change (still 36).
@@ -162,7 +163,7 @@ CAPTION: *We'd been doing this since we could stand. Nobody taught us. We just k
 **P4, Ren doesn't see the crack. He sees the opening.** A kick lands clean to Kuro's chest.
 SFX: **THMP**
 **P5.** Kuro staggers back a step. Ren's face lights up, he has *never* landed that before.
-REN: *", Ha! Got you!"*
+REN: *"Ha! Got you!"*
 **P6.** Kuro doesn't celebrate. One hand to his chest, the other still half-looking at itself. Something is wrong and only he knows it.
 
 > **THE OPENING IS THE CURSE.** Ren lands his first-ever clean hit only because Kuro's power made him flinch. Ren reads it as finally winning; the reader later understands it was never real. Play Ren's delight completely genuine, he has no idea what he just saw.

@@ -2,7 +2,7 @@
 
 This repo is the working home of **GOD CELL**, an original action/shonen manga series by JJ Forge. It holds the canon, the 37-page one-shot in production, design briefs, and marketing material. It is a writing project, not software: the deliverables are Markdown docs, HTML promo pages and image assets.
 
-**The full operating manual is `PROJECT_INSTRUCTIONS_v40.md` (repo root). Read it before doing anything.** This file is the short version plus repo-specific rules.
+**The full operating manual is `PROJECT_INSTRUCTIONS_v41.md` (repo root). Read it before doing anything.** This file is the short version plus repo-specific rules.
 
 ## Start of every session
 1. Read `canon/series_bible_v26.md` first. It is the single source of truth for all canon.
@@ -39,8 +39,6 @@ Creative partner and story editor, not an order-taker. Push back plainly when an
 | `assets/` | misc reference material (cover credit text) |
 | `archive/` | superseded drafts kept for reference only. Do not work from them. |
 
-## Open items (as of 09 Dec 2026)
-- `marketing/god_cell_runway_plan_v07.md` still has the retired R1,200/month figure in three places (Webtoon/Tapas note, personal-account rule, Pillar 3 example).
-- Script p.10 typo: `", Ha! Got you!"` should read `"Ha! Got you!"`.
+## Open items (as of 10 Dec 2026)
 - `GC_Storyboard_example_v02.pdf` pages 18–19 headers use a stand-in mono font (cosmetic).
 - `assets/DOC042_cover_credit.md` is the text only; the original cover-credit PDF scan was not copied.
