@@ -2,7 +2,7 @@
 
 This repo is the working home of **GOD CELL**, an original action/shonen manga series by JJ Forge. It holds the canon, the 37-page one-shot in production, design briefs, and marketing material. It is a writing project, not software: the deliverables are Markdown docs, HTML promo pages and image assets.
 
-**The full operating manual is `PROJECT_INSTRUCTIONS_v41.md` (repo root). Read it before doing anything.** This file is the short version plus repo-specific rules.
+**The full operating manual is `PROJECT_INSTRUCTIONS_v42.md` (repo root). Read it before doing anything.** This file is the short version plus repo-specific rules.
 
 ## Start of every session
 1. Read `canon/series_bible_v26.md` first. It is the single source of truth for all canon.
