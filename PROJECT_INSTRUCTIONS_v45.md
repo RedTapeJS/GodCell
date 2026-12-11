@@ -1,5 +1,6 @@
 # GOD CELL, PROJECT INSTRUCTIONS
 
+> **VERSION 45 · 11 December 2026**, supersedes v44, delete it. Changed: ADDED **`BRIEF_kei` v01** (`design/`, .html + .pdf), the artist-facing Kei Yomogi character bio for Gabi, sourced from the bible's Kei Yomogi section, the Season 1 outline and the B&W design bible. Includes two references chosen by the creator (overall style: calm face, generally short messy hair with a thin ponytail; reading glasses with a blue sheen on the lenses), recorded as inspiration only, NOT locked: not yet in either design edition. Carries editorial suggestions (Kanmuri uniform in place of the reference suit, drop the tie pin and pendant, slighter build, keep the blue on the lenses not in his eyes since cold blue eyes are Kuro's, lens glare as the cue his cell switches on); colour-edition eye and hair colour shown as open. Ledger and file list updated. No canon change.
 > **VERSION 44 · 10 December 2026**, supersedes v43, delete it. Changed: ADDED **`BRIEF_hinata` v01** (`design/`, .html + .pdf), the artist-facing Hinata Kaji character bio for Gabi, sourced from the bible §5b, the Season 1 outline and the B&W design bible. Includes a reference look chosen by the creator (the grin, long wild ponytail with a bow, flame held in the fist), recorded as inspiration only, NOT locked: it is not yet in either design edition. Carries editorial suggestions (Kanmuri uniform worn wild in place of the reference dress, drop the horn shapes, no glowing eyes by default, red hair rendered as the bible's dark airy tone in B&W, flame mood-shape vocabulary); her colour-edition hair and flame are shown as open. Ledger and file list updated. No canon change.
 > **VERSION 43 · 10 December 2026**, supersedes v42, delete it. Changed: ADDED **`BRIEF_saki` v01** (`design/`, .html + .pdf), the artist-facing Saki Hodaka character bio for Gabi, sourced from the bible §2b and the B&W design bible. Includes a reference look chosen by the creator (the white-tabard, dark-armour outfit; hair long but normally tied up in a neat bun, the creator's call) plus a second reference for the spear, recorded as inspiration only, NOT locked: it is not yet in either design edition. Carries editorial suggestions (keep the spear, lighter armour, modern House battle dress, collar kept below the mouth so she never rhymes with the Enforcer's respirator, no glowing eyes); her age is shown as open. Ledger and file list updated. No canon change.
 > **VERSION 42 · 10 December 2026**, supersedes v41, delete it. Changed: ADDED **`BRIEF_genzo` v01** (`design/`, .html + .pdf), the artist-facing Genzo Iwato character bio for Gabi, sourced from the bible §2b, the Season 1 outline and the B&W design bible. Includes a reference look chosen by the creator, recorded there as inspiration only, NOT locked: it is not yet in either design edition, and his age is shown as 40s to 50s, open. Ledger and file list updated. No canon change.
@@ -66,7 +67,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `series_bible` | **v26** | 09 Nov 2026 |
 | `god_cell_oneshot_script` | **v18** | 10 Dec 2026 |
 | `god_cell_runway_plan` | **v08** | 10 Dec 2026 |
-| `PROJECT_INSTRUCTIONS` | **v44** | 10 Dec 2026 |
+| `PROJECT_INSTRUCTIONS` | **v45** | 11 Dec 2026 |
 | `season1_outline` | **v06** | 21 Sep 2026 |
 | `god_cell_character_design_MANGA` | **v06** | 31 Jul 2026 |
 | `god_cell_character_design_COLOR` | **v08** | 21 Sep 2026 |
@@ -80,6 +81,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `BRIEF_genzo` (.html + .pdf) | **v01** | 10 Dec 2026 · Genzo Iwato bio for the artist; reference look not locked |
 | `BRIEF_saki` (.html + .pdf) | **v01** | 10 Dec 2026 · Saki Hodaka bio for the artist; reference look not locked |
 | `BRIEF_hinata` (.html + .pdf) | **v01** | 10 Dec 2026 · Hinata Kaji bio for the artist; reference look not locked |
+| `BRIEF_kei` (.html + .pdf) | **v01** | 11 Dec 2026 · Kei Yomogi bio for the artist; reference look not locked |
 | `god_cell_brand` | **v05** | 06 Aug 2026 |
 | `god_cell_webtoon_ep1` | **v06** | 21 Sep 2026 |
 | `god_cell_oneshot_teaser.html` | live | 21 Sep 2026 · page count 37 |
@@ -107,6 +109,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 - `BRIEF_genzo.html` / `.pdf`, **the artist-facing Genzo Iwato bio** (role, personality, power, B&W tells, Season 1 beats, key lines, open design items, reference look). The PDF is the WhatsApp-friendly copy. The bible and design bible stay canon; this is the sendable summary.
 - `BRIEF_saki.html` / `.pdf`, **the artist-facing Saki Hodaka bio** (role, personality, power, reference look and what to change, B&W notes, her first note with Ren, open design items). The PDF is the WhatsApp-friendly copy. The bible and design bible stay canon; this is the sendable summary.
 - `BRIEF_hinata.html` / `.pdf`, **the artist-facing Hinata Kaji bio** (role, personality, unstable flame, reference look and what to change, B&W flame notes, her mirror bond with Ren, her Season 1 beats, open design items). The PDF is the WhatsApp-friendly copy. The bible and design bible stay canon; this is the sendable summary.
+- `BRIEF_kei.html` / `.pdf`, **the artist-facing Kei Yomogi bio** (role, personality, analysis power, reference look and what to change, glasses and B&W overlay-line notes, his partnership with Ren, his Season 1 beats, open design items). The PDF is the WhatsApp-friendly copy. The bible and design bible stay canon; this is the sendable summary.
 - `god_cell_runway_plan.md`, the pre-launch audience plan. Accounts, five content pillars, launch sequencing.
 - `god_cell_brand.md`, **locked visual identity** for all promo/marketing. Hard black/white split, cell-blue accent (#7ED9FC), grotesque wordmark, #GODCELL pill. Governs avatars, banners, social cards and the promo docs (which still need restyling to it).
 - `god_cell_promo_audience.html`, the **series pitch** promo (sells the whole world/story). Prints to PDF.
