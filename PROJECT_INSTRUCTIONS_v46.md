@@ -1,5 +1,6 @@
 # GOD CELL, PROJECT INSTRUCTIONS
 
+> **VERSION 46 · 29 December 2026**, supersedes v45, delete it. Changed: ADDED **`god_cell_friends_promo` v01** (`marketing/`, .html + .pdf), a 12-page, phone-shaped, easy-to-read introduction to the world, adventure and characters for sharing with friends. Uses the approved cover, the Ren card, the masked portrait and single cropped one-shot panels (never a full page). Spoiler-light: it does not say who the masked enforcer is, does not mention the fifth cell splitting between the twins, and does not link the Order to Eden. Ledger and file list updated. No canon change.
 > **VERSION 45 · 11 December 2026**, supersedes v44, delete it. Changed: ADDED **`BRIEF_kei` v01** (`design/`, .html + .pdf), the artist-facing Kei Yomogi character bio for Gabi, sourced from the bible's Kei Yomogi section, the Season 1 outline and the B&W design bible. Includes two references chosen by the creator (neat and tidy throughout; overall style: calm face, generally short neat hair with a thin ponytail and electric-blue streaks; reading glasses with a blue sheen on the lenses), recorded as inspiration only, NOT locked: not yet in either design edition. Carries editorial suggestions (Kanmuri uniform worn pressed and neat in place of the reference suit, drop the tie pin and pendant, slighter build, keep the blue in the hair and on the lenses, not in his eyes since cold blue eyes are Kuro's, lens glare as the cue his cell switches on); colour-edition eye and hair colour shown as open. Ledger and file list updated. No canon change.
 > **VERSION 44 · 10 December 2026**, supersedes v43, delete it. Changed: ADDED **`BRIEF_hinata` v01** (`design/`, .html + .pdf), the artist-facing Hinata Kaji character bio for Gabi, sourced from the bible §5b, the Season 1 outline and the B&W design bible. Includes a reference look chosen by the creator (the grin, long wild ponytail with a bow, flame held in the fist), recorded as inspiration only, NOT locked: it is not yet in either design edition. Carries editorial suggestions (Kanmuri uniform worn wild in place of the reference dress, drop the horn shapes, no glowing eyes by default, red hair rendered as the bible's dark airy tone in B&W, flame mood-shape vocabulary); her colour-edition hair and flame are shown as open. Ledger and file list updated. No canon change.
 > **VERSION 43 · 10 December 2026**, supersedes v42, delete it. Changed: ADDED **`BRIEF_saki` v01** (`design/`, .html + .pdf), the artist-facing Saki Hodaka character bio for Gabi, sourced from the bible §2b and the B&W design bible. Includes a reference look chosen by the creator (the white-tabard, dark-armour outfit; hair long but normally tied up in a neat bun, the creator's call) plus a second reference for the spear, recorded as inspiration only, NOT locked: it is not yet in either design edition. Carries editorial suggestions (keep the spear, lighter armour, modern House battle dress, collar kept below the mouth so she never rhymes with the Enforcer's respirator, no glowing eyes); her age is shown as open. Ledger and file list updated. No canon change.
@@ -67,7 +68,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `series_bible` | **v26** | 09 Nov 2026 |
 | `god_cell_oneshot_script` | **v18** | 10 Dec 2026 |
 | `god_cell_runway_plan` | **v08** | 10 Dec 2026 |
-| `PROJECT_INSTRUCTIONS` | **v45** | 11 Dec 2026 |
+| `PROJECT_INSTRUCTIONS` | **v46** | 29 Dec 2026 |
 | `season1_outline` | **v06** | 21 Sep 2026 |
 | `god_cell_character_design_MANGA` | **v06** | 31 Jul 2026 |
 | `god_cell_character_design_COLOR` | **v08** | 21 Sep 2026 |
@@ -87,6 +88,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 | `god_cell_oneshot_teaser.html` | live | 21 Sep 2026 · page count 37 |
 | `god_cell_oneshot_promo.html` | live | 31 Jul 2026 |
 | `god_cell_promo_audience.html` | live · brand v02 | 31 Jul 2026 |
+| `god_cell_friends_promo` (.html + .pdf) | **v01** | 29 Dec 2026 · spoiler-light intro for friends |
 | `GC_Storyboard_example` (.pdf) | **v02** | 01 Oct 2026 · 37-page skeleton, new pp.18–19 |
 | all others | **v01** | unchanged |
 
@@ -113,6 +115,7 @@ Help me build GOD CELL as a complete creative work *and* get the one-shot made.
 - `god_cell_runway_plan.md`, the pre-launch audience plan. Accounts, five content pillars, launch sequencing.
 - `god_cell_brand.md`, **locked visual identity** for all promo/marketing. Hard black/white split, cell-blue accent (#7ED9FC), grotesque wordmark, #GODCELL pill. Governs avatars, banners, social cards and the promo docs (which still need restyling to it).
 - `god_cell_promo_audience.html`, the **series pitch** promo (sells the whole world/story). Prints to PDF.
+- `god_cell_friends_promo.html` / `.pdf`, **the spoiler-light friends promo** (world, cells, twins, adventure, crew). Phone-shaped; the PDF is the WhatsApp-friendly copy. Send this one to new readers; `god_cell_promo_audience.html` gives away who the masked enforcer is.
 - `god_cell_oneshot_teaser.html`, **one-shot excitement doc** (what the one-shot is + where it goes, tease-only, no reveals, works for any reader). Prints to PDF.
 - `god_cell_oneshot_promo.html`, **one-shot launch promo** for cold readers (read-it-free + follow + project context; handle now live as `@godcellmanga`; drop date still pending).
 - `god_cell_webtoon_ep1.md`, vertical-scroll material for the later colour/webtoon track; **secondary, may be out of date.**
